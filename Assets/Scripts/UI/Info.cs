@@ -1,0 +1,11 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class Info : MonoBehaviour
+{
+    public void HideInfoPanel()
+    {
+        gameObject.SetActive(false);
+    }
+}
